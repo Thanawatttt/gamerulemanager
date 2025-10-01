@@ -1,0 +1,15 @@
+name: GameRuleManager
+version: '${project.version}'
+main: com.meo.GameRuleManager
+api-version: '1.21'
+
+commands:
+  gamerulemanager:
+    description: Main command for GameRuleManager
+    aliases: [grm]
+    usage: /<command> reload
+    
+permissions:
+  gamerulemanager.reload:
+    description: Allows reloading the GameRuleManager configuration
+    default: op
